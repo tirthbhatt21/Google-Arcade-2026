@@ -2,7 +2,7 @@
 # ☁️ Google Cloud Arcade 2026 🎮
 
 <p align="center">
-  <img src="headernov.png" alt="Google Cloud Arcade 2026">
+  <img src="assets/headernov.png" alt="Google Cloud Arcade 2026">
 </p>
 
 <h3 align="center">Learn by Playing. Build Through Hands-on Labs. Grow with Google Cloud.</h3>
@@ -53,6 +53,30 @@ After consistent learning and dedication, I'm excited to celebrate these achieve
 
 ---
 
+## 🏠 Google Cloud Arcade — New Home 2026
+
+Welcome to the new home of Google Cloud Arcade!
+
+Explore the updated Arcade experience, discover learning opportunities, participate in exciting challenges, and continue building practical Google Cloud skills.
+
+<p align="center">
+  <a href="https://go.skills.google/arcade">
+    <img src="assets/IMG_2652.gif" alt="Google Cloud Arcade New Home 2026" width="55%">
+  </a>
+</p>
+
+<p align="center">
+  <b>Explore the New Google Cloud Arcade Experience! ☁️🎮</b>
+</p>
+
+<p align="center">
+  <a href="https://go.skills.google/arcade">
+    <img src="https://img.shields.io/badge/EXPLORE%20ARCADE-VISIT%20NOW-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Explore Google Cloud Arcade">
+  </a>
+</p>
+
+---
+
 ## 🎯 Milestone Completion
 
 Successfully completed all four standard milestones of the program.
@@ -82,9 +106,10 @@ Successfully completed all five bonus requirements!
 
 ---
 
+
 ## 🎮 What is Google Cloud Arcade?
 
-[Google Cloud Arcade](https://go.cloudskillsboost.google/arcade) is a gamified learning experience designed to help learners develop practical cloud computing skills.
+[Google Cloud Arcade](https://go.skills.google/arcade) is a gamified learning experience designed to help learners develop practical cloud computing skills.
 
 Through interactive labs, challenges, and structured learning activities, participants get opportunities to explore Google Cloud services and gain hands-on experience with real-world cloud technologies.
 
@@ -159,39 +184,35 @@ A visual collection of my Google Cloud Arcade progress, milestone completions, a
 ### 🎮 Arcade Progress
 
 <p align="center">
-  <img src="dashboard.png" alt="Google Cloud Arcade Dashboard" width="90%">
-</p>
-
-### 
-
----
-
-<p align="center">
-  <img src="dash_1.png" alt="Google Cloud Arcade Dashboard" width="90%">
+  <img src="assets/dashboard.png" alt="Google Cloud Arcade Dashboard" width="90%">
 </p>
 
 <p align="center">
-  <img src="5.png" alt="Google Cloud Arcade Progress" >
+  <img src="assets/dash_1.png" alt="Google Cloud Arcade Dashboard" width="90%">
+</p>
+
+<p align="center">
+  <img src="assets/5.png" alt="Google Cloud Arcade Progress">
 </p>
 
 ### 🏆 Ultimate Milestone Achievement
 
 <p align="center">
-  <img src="1.png" alt="Ultimate Milestone Achievement 1" >
+  <img src="assets/1.png" alt="Ultimate Milestone Achievement 1">
 </p>
 
 <p align="center">
-  <img src="2.png" alt="Ultimate Milestone Achievement 2">
+  <img src="assets/2.png" alt="Ultimate Milestone Achievement 2">
 </p>
 
 <p align="center">
-  <img src="3.png" alt="Ultimate Milestone Achievement 3">
+  <img src="assets/3.png" alt="Ultimate Milestone Achievement 3">
 </p>
 
 ### 🌟 Bonus Milestone Achievement
 
 <p align="center">
-  <img src="4.png" alt="Google Cloud Arcade Bonus Milestone Completion">
+  <img src="assets/4.png" alt="Google Cloud Arcade Bonus Milestone Completion">
 </p>
 
 ### 🎖️ Skill Badges Collection
@@ -234,6 +255,41 @@ One of the most valuable aspects of my Google Cloud learning journey was experie
 
 ---
 
+
+## 🎁 Google Cloud Arcade — Swags & Rewards
+
+Learning, building, completing challenges, and celebrating achievements made this journey even more exciting!
+
+The Google Cloud Arcade experience is not just about earning badges; it is also about celebrating progress, participating in challenges, and enjoying the rewards along the way.
+
+<p align="center">
+  <img src="assets/1.gif" alt="Google Cloud Arcade Swags and Rewards" width="45%">
+  <img src="assets/2.gif" alt="Google Cloud Arcade Swags and Rewards" width="45%">
+
+</p>
+
+
+<p align="center">
+  <img src="assets/3.gif" alt="Google Cloud Arcade Swags and Rewards" width="45%">
+  <img src="assets/4.gif" alt="Google Cloud Arcade Swags and Rewards" width="45%">
+</p>
+
+
+<p align="center">
+  <img src="assets/5.gif" alt="Google Cloud Arcade Swags and Rewards" width="45%">
+</p>
+
+
+<p align="center">
+  <b>Learn by Playing. Earn Rewards. Celebrate Achievements! 🎉</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Google%20Cloud-Arcade%20Rewards-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud Arcade Rewards">
+</p>
+
+---
+
 ## 💡 Key Takeaways
 
 This journey was more than earning badges. It was an opportunity to develop practical knowledge and strengthen my technical foundation.
@@ -262,8 +318,7 @@ This achievement is another step forward in my continuous learning journey.
 
 ## 🎉 My 2026 Achievement Summary
 
-
-<h3 align="center">19 Arcade Games • 76 Skill Badges</h3>
+<h3 align="center">69 Arcade Games • 100 Skill Badges</h3>
 
 <h3 align="center">🏆 Ultimate Milestone Completed</h3>
 
@@ -277,7 +332,8 @@ This achievement is another step forward in my continuous learning journey.
 
 ## 🔗 Connect & Explore
 
-- 🌐 [Google Cloud Arcade](https://go.cloudskillsboost.google/arcade)
+- 🏠 [New Google Cloud Arcade Home](https://go.skills.google/arcade)
+- 🎮 [Google Cloud Arcade](https://go.cloudskillsboost.google/arcade)
 - 🎓 [My Google Cloud Public Skills Profile](https://www.skills.google/public_profiles/68014321-4be6-4b1d-9088-4404112b0625)
 
 ---
@@ -287,18 +343,18 @@ This achievement is another step forward in my continuous learning journey.
 </p>
 
 <p align="center">
-  <img src="Google_Cloud_Storage_logo.png" alt="Google Cloud" >
+  <img src="assets/Google_Cloud_Storage_logo.png" alt="Google Cloud">
 </p>
-
 
 ---
 
 ## ⚠️ Disclaimer
 
 This repository documents my personal learning journey and achievements through the **Google Cloud Arcade Facilitator Program 2026**.
+
 - All achievements, badge counts, and milestone completion details are based on my personal Google Cloud Skills profile and program progress.
 - This repository is an independent personal project and is not officially affiliated with, endorsed by, or sponsored by Google LLC.
+
 This repository is intended to share my learning experience, celebrate achievements, and encourage others to explore cloud technologies.
 
 ---
-
