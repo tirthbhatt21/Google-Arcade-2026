@@ -277,6 +277,7 @@ The Google Cloud Arcade experience is not just about earning badges; it is also 
 
 <p align="center">
   <img src="assets/5.gif" alt="Google Cloud Arcade Swags and Rewards" width="45%">
+    <img src="assets/6.gif" alt="Google Cloud Arcade Swags and Rewards" width="45%">
 </p>
 
 
