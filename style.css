@@ -1,0 +1,1003 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rouge+Script&display=swap');
+
+
+/* =========================================
+   GLOBAL RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #000;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    font-family: "Press Start 2P", system-ui;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Press Start 2P", system-ui;
+}
+
+.press-start-2p-regular {
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+/* =========================================
+   MAIN WRAPPER
+========================================= */
+
+.main {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+
+    padding: 40px 5%;
+    position: relative;
+}
+
+.wrapper {
+    width: 100%;
+    min-height: 100vh;
+
+    display: grid;
+    grid-template-columns: 300px 1fr 250px;
+
+    align-items: center;
+    gap: 40px;
+
+    padding: 40px;
+    position: relative;
+}
+
+
+/* =========================================
+   LEFT PANEL
+========================================= */
+
+.left-panel {
+    color: #fff;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.left-panel h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.left-panel p {
+    color: #aaa;
+    line-height: 1.8;
+}
+
+.left-panel img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* =========================================
+   CENTER IMAGE SCROLLER
+========================================= */
+
+.scroller {
+    width: 100%;
+    height: 90vh;
+
+    overflow: hidden;
+    border-radius: 20px;
+
+    position: relative;
+}
+
+.scroller-track {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    animation: scrollUp 25s linear infinite;
+}
+
+.scroller:hover .scroller-track {
+    animation-play-state: paused;
+}
+
+.scroller img {
+    width: 100%;
+    height: auto;
+
+    flex-shrink: 0;
+    object-fit: cover;
+    display: block;
+
+    border-radius: 24px;
+
+    transform: scale(.95);
+    transition: .3s;
+
+    border: 6px solid #fff;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .35);
+}
+
+.scroller img:hover {
+    transform: scale(1);
+}
+
+
+/* =========================================
+   IMAGE SCROLL ANIMATION
+========================================= */
+
+@keyframes scrollUp {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-50%);
+    }
+}
+
+
+/* =========================================
+   SCROLLER FADE EDGES
+========================================= */
+
+.scroller::before,
+.scroller::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+
+    width: 100%;
+    height: 80px;
+
+    z-index: 2;
+    pointer-events: none;
+}
+
+.scroller::before {
+    top: 0;
+
+    background: linear-gradient(
+        to bottom,
+        #111,
+        transparent
+    );
+}
+
+.scroller::after {
+    bottom: 0;
+
+    background: linear-gradient(
+        to top,
+        #111,
+        transparent
+    );
+}
+
+
+/* =========================================
+   RIGHT PANEL
+========================================= */
+
+.right-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    margin-left: -25px;
+}
+
+.tag {
+    color: white;
+
+    padding: 12px 20px;
+
+    border-radius: 40px;
+
+    border: 1px solid rgba(255, 255, 255, .2);
+
+    width: fit-content;
+}
+
+
+/* =========================================
+   PRIZE BUTTON
+========================================= */
+
+.tag-btn {
+    display: inline-block;
+
+    padding: 15px 22px;
+
+    color: #fff;
+    background: #222;
+
+    text-decoration: none;
+
+    border: 1px solid rgba(255,255,255,.3);
+    border-radius: 10px;
+
+    box-shadow: 0 5px 0 #111;
+
+    transition: all .25s ease;
+}
+
+.tag-btn:hover {
+    background: #ff8000;
+    color: #fff;
+
+    border-color: #ff8000;
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 8px 0 #b34d00,
+        0 12px 20px rgba(255,128,0,.35);
+}
+
+.tag-btn:active {
+    transform: translateY(3px);
+
+    box-shadow: 0 2px 0 #b34d00;
+}
+
+
+/* =========================================
+   DIWALI FIREWORKS CANVAS
+========================================= */
+
+#diwaliCanvas {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100vw;
+    height: 100vh;
+
+    z-index: 1000;
+
+    pointer-events: none;
+    overflow: hidden;
+}
+
+
+/* =========================================
+   DIWALI BANNER GLOW
+========================================= */
+
+.diwali-banner-glow {
+    text-shadow:
+        0 0 10px #ff9933,
+        0 0 20px #ffcc00,
+        0 0 30px #ff3300 !important;
+}
+
+
+/* =========================================
+   DIYA ANIMATION
+========================================= */
+
+.pixel-diya-svg {
+    width: 65px;
+    height: 65px;
+
+    shape-rendering: crispEdges;
+
+    animation: diyaBob 2.5s infinite alternate ease-in-out;
+
+    filter: drop-shadow(
+        0 0 10px rgba(255, 167, 38, .6)
+    );
+}
+
+.svg-flame {
+    transform-origin: 8px 10px;
+
+    animation: flameFlicker .8s infinite alternate ease-in-out;
+}
+
+
+/* =========================================
+   FLAME FLICKER
+========================================= */
+
+@keyframes flameFlicker {
+
+    0% {
+        transform: scale(1) skewX(-2deg);
+        opacity: .9;
+    }
+
+    50% {
+        transform: scale(1.05, 1.1) skewX(2deg);
+        opacity: 1;
+        filter: brightness(1.2);
+    }
+
+    100% {
+        transform: scale(.95, .9) skewX(-1deg);
+        opacity: .85;
+        filter: brightness(.9);
+    }
+}
+
+
+/* =========================================
+   DIYA FLOATING ANIMATION
+========================================= */
+
+@keyframes diyaBob {
+
+    0% {
+        transform: translateY(0);
+
+        filter: drop-shadow(
+            0 0 8px rgba(255, 167, 38, .6)
+        );
+    }
+
+    100% {
+        transform: translateY(-4px);
+
+        filter: drop-shadow(
+            0 0 16px rgba(255, 167, 38, 1)
+        );
+    }
+}
+
+
+/* =========================================
+   PRIZE TITLE ROW
+========================================= */
+
+.prize-title-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+
+/* =========================================
+   PRIZE SIDEBAR OVERLAY
+========================================= */
+
+.sidebar-overlay {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0, 0, 0, .75);
+
+    z-index: 1998;
+
+    opacity: 0;
+    visibility: hidden;
+
+    pointer-events: none;
+
+    transition:
+        opacity 1.5s ease,
+        visibility 0s linear 1.5s;
+
+    cursor: pointer;
+}
+
+.sidebar-overlay.active {
+    opacity: 1;
+    visibility: visible;
+
+    pointer-events: auto;
+
+    transition:
+        opacity 1.5s ease,
+        visibility 0s;
+}
+
+
+/* =========================================
+   PRIZE SIDEBAR
+========================================= */
+
+.prize-sidebar {
+    position: fixed;
+
+    top: 0;
+    right: 0;
+
+    width: 70%;
+    height: 100vh;
+
+    background: #101010;
+
+    z-index: 1999;
+
+    padding: 35px;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    border-left: 3px solid #ff8000;
+
+    transform: translateX(100%);
+
+    visibility: hidden;
+
+    transition:
+        transform 1.5s cubic-bezier(.77, 0, .18, 1),
+        visibility 0s linear 1.5s;
+
+    scrollbar-width: thin;
+    scrollbar-color: #ff8000 #111;
+}
+
+.prize-sidebar.active {
+    transform: translateX(0);
+
+    visibility: visible;
+
+    transition:
+        transform 1.5s cubic-bezier(.77, 0, .18, 1),
+        visibility 0s;
+}
+
+
+/* =========================================
+   SIDEBAR HEADER
+========================================= */
+
+.sidebar-header {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 35px;
+    padding-bottom: 25px;
+
+    border-bottom: 1px solid rgba(255,255,255,.2);
+}
+
+.sidebar-header h2 {
+    color: #ff8000;
+
+    font-size: 22px;
+
+    margin-bottom: 15px;
+
+    text-shadow:
+        0 0 10px rgba(255,128,0,.5);
+}
+
+.sidebar-header p {
+    color: #aaa;
+    font-size: 10px;
+}
+
+
+/* =========================================
+   CLOSE SIDEBAR BUTTON
+========================================= */
+
+.close-sidebar {
+    width: 45px;
+    height: 45px;
+
+    flex-shrink: 0;
+
+    border: 2px solid #ff8000;
+    border-radius: 10px;
+
+    background: #222;
+    color: white;
+
+    font-size: 30px;
+
+    cursor: pointer;
+
+    transition: .3s ease;
+}
+
+.close-sidebar:hover {
+    background: #ff8000;
+    color: #fff;
+
+    transform: rotate(90deg);
+
+    box-shadow: 0 0 20px rgba(255,128,0,.5);
+}
+
+.close-sidebar:active {
+    transform: scale(.9);
+}
+
+
+/* =========================================
+   PRIZE GRID
+========================================= */
+
+.prize-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+
+    width: 100%;
+}
+
+
+/* =========================================
+   PRIZE CARD
+========================================= */
+
+.prize-card {
+    width: 100%;
+
+    background: #1d1d1d;
+
+    border: 2px solid rgba(209, 209, 209, 0.5);
+
+    border-radius: 18px;
+
+    padding: 15px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    overflow: hidden;
+
+    position: relative;
+
+    transition: all .3s ease;
+}
+
+.prize-card:hover {
+    transform: translateY(-8px);
+
+    border-color: #f9f9f9;
+
+    background: #292019;
+
+    box-shadow:
+        0 10px 30px rgba(183, 176, 169, 0.25),
+        inset 0 0 15px rgba(140, 133, 127, 0.08);
+}
+
+
+/* =========================================
+   PRIZE IMAGE
+========================================= */
+
+.prize-card img {
+    width: 100%;
+
+    object-fit: contain;
+
+    margin-bottom: 12px;
+
+    transition: transform .3s ease;
+}
+
+.prize-card:hover img {
+    transform: scale(1.08);
+}
+
+
+/* =========================================
+   PRIZE CARD TITLE
+========================================= */
+
+.prize-card h3 {
+    color: #ff9933;
+
+    font-size: 11px;
+
+    margin-bottom: 10px;
+}
+
+
+/* =========================================
+   PRIZE CARD DESCRIPTION
+========================================= */
+
+.prize-card p {
+    color: #aaa;
+
+    font-size: 8px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   SIDEBAR SCROLLBAR
+========================================= */
+
+.prize-sidebar::-webkit-scrollbar {
+    width: 8px;
+}
+
+.prize-sidebar::-webkit-scrollbar-track {
+    background: #111;
+}
+
+.prize-sidebar::-webkit-scrollbar-thumb {
+    background: #ff8000;
+    border-radius: 20px;
+}
+
+.prize-sidebar::-webkit-scrollbar-thumb:hover {
+    background: #ffb15c;
+}
+
+
+/* =========================================
+   SIDEBAR FOCUS ACCESSIBILITY
+========================================= */
+
+.tag-btn:focus-visible,
+.close-sidebar:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1200px) {
+
+    .wrapper {
+        grid-template-columns: 250px 1fr 180px;
+        gap: 25px;
+        padding: 30px;
+    }
+
+    .left-panel h1 {
+        font-size: 2.3rem;
+    }
+
+    .prize-sidebar {
+        width: 80%;
+    }
+
+    .prize-grid {
+        gap: 18px;
+    }
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .wrapper {
+        grid-template-columns: 220px 1fr 150px;
+
+        gap: 20px;
+        padding: 25px;
+    }
+
+    .left-panel h1 {
+        font-size: 2rem;
+    }
+
+    .scroller {
+        height: 80vh;
+    }
+
+    .prize-sidebar {
+        width: 85%;
+        padding: 25px;
+    }
+
+    .prize-grid {
+        gap: 15px;
+    }
+
+    .prize-card h3 {
+        font-size: 10px;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .wrapper {
+        grid-template-columns: 1fr;
+
+        min-height: auto;
+
+        gap: 30px;
+        padding: 30px 20px;
+    }
+
+    .left-panel {
+        text-align: center;
+        align-items: center;
+    }
+
+    .left-panel h1 {
+        font-size: 1.5rem;
+    }
+
+    .scroller {
+        width: 100%;
+        height: 70vh;
+    }
+
+    .right-panel {
+        flex-direction: row;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        margin-left: 0;
+    }
+
+    .tag {
+        padding: 10px 15px;
+    }
+
+    /* SIDEBAR */
+
+    .prize-sidebar {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .sidebar-header {
+        margin-bottom: 25px;
+        padding-bottom: 18px;
+    }
+
+    .sidebar-header h2 {
+        font-size: 15px;
+    }
+
+    .sidebar-header p {
+        font-size: 8px;
+    }
+
+    /* TWO CARDS PER ROW */
+
+    .prize-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+    }
+
+    .prize-card {
+        padding: 8px;
+        border-radius: 12px;
+    }
+
+    .prize-card img {
+        width: 80%;
+        height: 65%;
+    }
+
+    .prize-card h3 {
+        font-size: 9px;
+        margin-bottom: 7px;
+    }
+
+    .prize-card p {
+        font-size: 7px;
+    }
+
+    .close-sidebar {
+        width: 38px;
+        height: 38px;
+        font-size: 25px;
+    }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+    .wrapper {
+        padding: 20px 15px;
+    }
+
+    .left-panel h1 {
+        font-size: 1.2rem;
+    }
+
+    .prize-sidebar {
+        padding: 15px;
+    }
+
+    .prize-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .prize-card h3 {
+        font-size: 8px;
+    }
+
+    .prize-card p {
+        font-size: 6px;
+    }
+}
+
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation: none !important;
+    }
+
+}
+
+
+
+/* =========================================
+   DISCLAIMER SECTION
+========================================= */
+
+.disclaimer {
+    width: 90%;
+    max-width: 1200px;
+
+    margin: 40px auto;
+    padding: 30px 35px;
+
+    background: #101010;
+
+    border: 1px solid rgba(255, 128, 0, .35);
+    border-left: 4px solid #ff8000;
+
+    border-radius: 15px;
+
+    color: #aaa;
+
+    font-family: "Press Start 2P", system-ui;
+
+    line-height: 2;
+}
+
+.disclaimer h2 {
+    color: #ff9933;
+
+    font-size: 18px;
+
+    margin-bottom: 25px;
+
+    text-shadow:
+        0 0 10px rgba(255, 128, 0, .4);
+}
+
+.disclaimer p {
+    font-size: 9px;
+    line-height: 2.2;
+
+    margin-bottom: 20px;
+}
+
+.disclaimer ul {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+.disclaimer li {
+    font-size: 8px;
+    line-height: 2.3;
+
+    margin-bottom: 12px;
+}
+
+.disclaimer strong {
+    color: #ff9933;
+}
+
+.disclaimer-footer {
+    color: #ffb15c;
+    border-top: 1px solid rgba(255, 128, 0, .25);
+
+    padding-top: 20px;
+    margin-bottom: 0 !important;
+}
+
+
+/* =========================================
+   DISCLAIMER RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .disclaimer {
+        width: 92%;
+
+        padding: 22px 18px;
+
+        margin: 25px auto;
+    }
+
+    .disclaimer h2 {
+        font-size: 13px;
+    }
+
+    .disclaimer p {
+        font-size: 8px;
+    }
+
+    .disclaimer li {
+        font-size: 7px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .disclaimer {
+        padding: 18px 14px;
+    }
+
+    .disclaimer h2 {
+        font-size: 11px;
+    }
+
+    .disclaimer p {
+        font-size: 7px;
+    }
+
+    .disclaimer li {
+        font-size: 6px;
+    }
+
+}
