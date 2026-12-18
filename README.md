@@ -28,7 +28,7 @@ After consistent learning and dedication, I'm excited to celebrate these achieve
 ## 🏆 Achievement Highlights
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Badges-191%20%20Earned-673AB7?style=for-the-badge&logo=googlecloud&logoColor=white" alt="194 Total Skill Badges">
+  <img src="https://img.shields.io/badge/Total%20Badges-194%20%20Earned-673AB7?style=for-the-badge&logo=googlecloud&logoColor=white" alt="194 Total Skill Badges">
 </p>
 
 <p align="center">
