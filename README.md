@@ -53,29 +53,6 @@ After consistent learning and dedication, I'm excited to celebrate these achieve
 
 ---
 
-## 🏠 Google Cloud Arcade — New Home 2026
-
-Welcome to the new home of Google Cloud Arcade!
-
-Explore the updated Arcade experience, discover learning opportunities, participate in exciting challenges, and continue building practical Google Cloud skills.
-
-<p align="center">
-  <a href="https://go.skills.google/arcade">
-    <img src="assets/IMG_2652.gif" alt="Google Cloud Arcade New Home 2026" width="55%">
-  </a>
-</p>
-
-<p align="center">
-  <b>Explore the New Google Cloud Arcade Experience! ☁️🎮</b>
-</p>
-
-<p align="center">
-  <a href="https://go.skills.google/arcade">
-    <img src="https://img.shields.io/badge/EXPLORE%20ARCADE-VISIT%20NOW-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Explore Google Cloud Arcade">
-  </a>
-</p>
-
----
 
 ## 🎯 Milestone Completion
 
