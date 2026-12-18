@@ -28,11 +28,11 @@ After consistent learning and dedication, I'm excited to celebrate these achieve
 ## 🏆 Achievement Highlights
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Badges-191%20%20Earned-673AB7?style=for-the-badge&logo=googlecloud&logoColor=white" alt="191 Total Skill Badges">
+  <img src="https://img.shields.io/badge/Total%20Badges-191%20%20Earned-673AB7?style=for-the-badge&logo=googlecloud&logoColor=white" alt="194 Total Skill Badges">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Arcade%20Games-69%20Completed-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="69 Arcade Games">
+  <img src="https://img.shields.io/badge/Arcade%20Games-72%20Completed-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="72 Arcade Games">
   <img src="https://img.shields.io/badge/Skill%20Badges-100%20Earned-34A853?style=for-the-badge&logo=googlecloud&logoColor=white" alt="100 Skill Badges">
 </p>
 
@@ -43,7 +43,7 @@ After consistent learning and dedication, I'm excited to celebrate these achieve
 
 | 🏅 Achievement | 🎯 Result |
 |:---|:---:|
-| Arcade Games | **69 Completed** |
+| Arcade Games | **72 Completed** |
 | Skill Badges | **100 Earned** |
 | Milestone 1 | ✅ Completed |
 | Milestone 2 | ✅ Completed |
@@ -218,7 +218,7 @@ A visual collection of my Google Cloud Arcade progress, milestone completions, a
 ### 🎖️ Skill Badges Collection
 
 <p align="center">
-  <img src="assets/images/skill-badges-collection.png" alt="Google Cloud Skill Badges Collection" width="100%">
+  <img src="assets/skill-badges-collection.png" alt="Google Cloud Skill Badges Collection" width="100%">
 </p>
 
 ---
@@ -319,7 +319,7 @@ This achievement is another step forward in my continuous learning journey.
 
 ## 🎉 My 2026 Achievement Summary
 
-<h3 align="center">69 Arcade Games • 100 Skill Badges</h3>
+<h3 align="center">72 Arcade Games • 100 Skill Badges</h3>
 
 <h3 align="center">🏆 Ultimate Milestone Completed</h3>
 
