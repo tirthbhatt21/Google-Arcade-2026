@@ -8,14 +8,14 @@
 <h3 align="center">Learn by Playing. Build Through Hands-on Labs. Grow with Google Cloud.</h3>
 
 <p align="center">
-  <b>My Google Cloud Arcade Facilitator Program 2026 Journey</b>
+  <b>My Google Cloud Arcade Program 2026 Journey</b>
 </p>
 
 ---
 
 ## 🌟 About My Journey
 
-I'm proud to share my learning journey through the **Google Cloud Arcade Facilitator Program 2026**!
+I'm proud to share my learning journey through the **Google Cloud Arcade Program 2026**!
 
 Throughout this program, I explored Google Cloud technologies through interactive Arcade Games, hands-on labs, practical challenges, and Skill Badge activities.
 
@@ -286,7 +286,7 @@ I believe learning becomes more meaningful when knowledge is transformed into pr
 
 ## 🙌 Acknowledgement
 
-A big thank you to the **Google Cloud Arcade Facilitator Program 2026** team, Google Cloud learning community, and everyone who contributed to making this journey engaging and rewarding.
+A big thank you to the **Google Cloud Arcade Program 2026** team, Google Cloud learning community, and everyone who contributed to making this journey engaging and rewarding.
 
 The program provided an excellent opportunity to explore cloud technologies, practice new skills, and continue growing as a technology enthusiast.
 
@@ -328,7 +328,7 @@ This achievement is another step forward in my continuous learning journey.
 
 ## ⚠️ Disclaimer
 
-This repository documents my personal learning journey and achievements through the **Google Cloud Arcade Facilitator Program 2026**.
+This repository documents my personal learning journey and achievements through the **Google Cloud Arcade Program 2026**.
 
 - All achievements, badge counts, and milestone completion details are based on my personal Google Cloud Skills profile and program progress.
 - This repository is an independent personal project and is not officially affiliated with, endorsed by, or sponsored by Google LLC.
