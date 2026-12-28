@@ -195,7 +195,9 @@ A visual collection of my Google Cloud Arcade progress, milestone completions, a
 ### 🎖️ Skill Badges Collection
 
 <p align="center">
-  <img src="assets/skill-badges-collection.png" alt="Google Cloud Skill Badges Collection" width="100%">
+  <img src="assets/p1.png" alt="Google Cloud Skill Badges Collection" width="50%">
+  
+  <img src="assets/p2.png" alt="Google Cloud Skill Badges Collection" width="50%">
 </p>
 
 ---
